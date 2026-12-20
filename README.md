@@ -5,23 +5,13 @@ My journey to becoming a Forward Deployed Engineer, following the
 Full plan: [STUDY_PLAN.md](STUDY_PLAN.md)
 
 ## About me
-<!-- TODO(human): 2-3 sentences. Who you are, why FDE, and what kind of customer problems you want to solve. -->
+
+I'm a Copmuter Science graduate training to become a Forward Deployed Engineer, the engineer who works directly with customers to turn AI into working solutions for their business. Over 16 weeks i will build hands-on projects from spam classifier to a RAG document assistant and a real-time voice AI agent.
 
 ## Progress
 | Week | Topic | What I built |
 |------|-------|--------------|
 | 0 | Python + Git basics | Rule-based spam detector, word counter, ticket analysis with pandas, safe LLM-JSON parser ([week00](week00)) |
-
-## Folder layout
-```
-FDE/
-├── README.md          ← you are here
-├── STUDY_PLAN.md      ← the 18-week plan
-├── requirements.txt   ← Python packages for the whole repo
-└── week00/            ← one folder per week
-    ├── day01_basics.py … day04_json_errors.py
-    └── data/          ← sample input files the lessons read
-```
 
 ## Run it
 ```powershell
@@ -30,3 +20,4 @@ python -m venv .venv
 pip install -r requirements.txt
 python week00\day04_json_errors.py
 ```
+
