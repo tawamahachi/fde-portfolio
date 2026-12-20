@@ -1,0 +1,11 @@
+id,customer,channel,message,minutes_to_reply,resolved
+1,Acme Ltd,email,Cannot log in to my account,45,True
+2,Bolt Co,chat,App crashes when I upload a file,5,True
+3,Acme Ltd,phone,I was charged twice this month,12,False
+4,Cedar Inc,email,How do I export my data,120,True
+5,Bolt Co,email,The dashboard is very slow,95,False
+6,Dune LLC,chat,Password reset email never arrived,8,True
+7,Cedar Inc,phone,Please cancel my subscription,15,True
+8,Dune LLC,email,Invoice has the wrong address,150,False
+9,Acme Ltd,chat,Where is the API documentation,6,True
+10,Bolt Co,phone,Data is missing after the update,20,False

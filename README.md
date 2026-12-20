@@ -12,6 +12,17 @@ Full plan: [STUDY_PLAN.md](STUDY_PLAN.md)
 |------|-------|--------------|
 | 0 | Python + Git basics | Rule-based spam detector, word counter, ticket analysis with pandas, safe LLM-JSON parser ([week00](week00)) |
 
+## Folder layout
+```
+FDE/
+├── README.md          ← you are here
+├── STUDY_PLAN.md      ← the 18-week plan
+├── requirements.txt   ← Python packages for the whole repo
+└── week00/            ← one folder per week
+    ├── day01_basics.py … day04_json_errors.py
+    └── data/          ← sample input files the lessons read
+```
+
 ## Run it
 ```powershell
 python -m venv .venv
