@@ -22,7 +22,7 @@ PRICE_PER_MILLION = {"input": 0.30, "output": 1.20}   # USD, peak price for deep
 # 2) The answer comes back as a list of "choices", each with a "message" inside.
 #    Just like Day 4: check the shape before you trust it.
 def get_text(response):
-    # TODO(human): return the answer text from the first choice's message, or "" if there is none.
+   
     if not response.choices:
         return ""
     message = getattr(response.choices[0], "message", None)
